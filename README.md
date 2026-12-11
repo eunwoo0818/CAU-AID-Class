@@ -58,3 +58,6 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ---
+
+## Author
+Developed by Choi Eunwoo [https://github.com/eunwoo0818/CAU-AID-Class/edit/main/README.md]
